@@ -1,10 +1,16 @@
 import { NextIntlClientProvider } from "next-intl";
+import { Metadata } from "next";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { Toaster } from "sonner";
 import { AppShell } from "@/components/UI/AppShell";
 import { Providers } from "@/components/UI/Providers";
 import { routing } from "@/i18n/routing";
 import "@/app/[locale]/globals.css";
+
+export const metadata: Metadata = {
+  title: "Aledev",
+  description: "Personal portfolio website from Alejandro Martinez software engineer.",
+};
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
