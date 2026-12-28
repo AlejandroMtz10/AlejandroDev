@@ -7,6 +7,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { Icon } from "@iconify/react";
 import { ThemeToggle } from "@/components/UI/ThemeToggle";
 import { LanguageSwitcher } from "@/components/UI/LanguageSwitcher";
+import Image from "next/image";
 
 interface SidebarProps {
   collapsed?: boolean;
@@ -51,8 +52,14 @@ export function Sidebar({
             title="aledev"
             className="flex items-center gap-2.5 text-lg font-bold tracking-tight text-slate-900 dark:text-white"
           >
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0C82FF] text-white shadow-sm">
-              <Icon icon="lucide:terminal" className="h-5 w-5" />
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-mist-100 text-white shadow-sm">
+              <Image
+                src="/images/logo/logo_v2.webp"
+                alt="aledev"
+                width={36}
+                height={36}
+                className="h-full w-full object-contain"
+              />
             </div>
             {!isCollapsed && <span>aledev</span>}
           </Link>
@@ -135,8 +142,14 @@ export function Sidebar({
           href={`/${locale}/home`}
           className="flex items-center gap-2 text-base font-bold text-slate-900 dark:text-white"
         >
-          <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0C82FF] text-white">
-            <Icon icon="lucide:terminal" className="h-4 w-4" />
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-mist-100 text-white">
+            <Image
+              src="/images/logo/logo_v2.webp"
+              alt="aledev"
+              width={32}
+              height={32}
+              className="h-full w-full object-contain"
+            />
           </div>
           <span>aledev</span>
         </Link>
