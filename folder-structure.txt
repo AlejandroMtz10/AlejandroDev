@@ -1,4 +1,4 @@
-portfolio-v2/
+AlejandroDev/
 ├── messages/
 │   ├── en.json
 │   └── es.json
@@ -15,7 +15,7 @@ portfolio-v2/
     └── app/
         └── [locale]/
             ├── layout.tsx
-            ├── page.tsx          # Redirige a /home o renderiza Home directamente
+            ├── page.tsx
             ├── home/
             │   └── page.tsx
             ├── about-me/
